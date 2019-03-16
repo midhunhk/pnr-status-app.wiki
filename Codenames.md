@@ -1,7 +1,14 @@
-Below are the codenames for the app.
+### Codenames
+The codenames for this app are Martian names
 
-Version 3.1 - Marvin  
-Version 3.2 - Marvin2  
-Version 3.3 - Notan  
+|Date   |Version | Codename  |
+|-------|--------|-----------|
+|Aug 2012   |3.0   |Lakor|
+|Jan 2013   |3.1   |Marvin|
+|May 2016   |3.2   |Marvin2|
+|Mar 2019   |4.0   |Notan|
+|Mar 2019   |4.1   |Od|
+
+
 
 https://www.cs.cmu.edu/~rgs/mmars-gloss.html
