@@ -13,5 +13,6 @@ It was at this time that I was learning Android app development and decided to w
 ### Version 4
 In order to comply with the latest Google Play polcies, mainly the following ones a Version 4.0 update was done in March .
  - Target Android API 28
- - Remove SMS_READ permission usage
+ - Remove `SMS_READ` permission usage  
+
 To achieve this, the project had to be first upgraded to the Gradle based Android Studio version from the legacy Eclipse project. Along with the upgrade, the app was given a fresh coat of paint and now follows Material Design principles.
