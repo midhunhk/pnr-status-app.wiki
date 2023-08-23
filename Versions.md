@@ -10,7 +10,15 @@ The codenames for this app are Martian names
 |TBD 2019   |5.0   |Orbitron|
 | TBD | TBD| Paladin|
 | TBD | TBD| Quantum|
-
+| TBD | TBD| Radiant|
+| TBD | TBD| Seraph|
+| TBD | TBD| Tempest|
+| TBD | TBD| Utopia|
+| TBD | TBD| Vanguard|
+| TBD | TBD| Wraith|
+| TBD | TBD| Xenon|
+| TBD | TBD| Yggdrasil|
+| TBD | TBD| Zenith|
 
 ### References
 https://www.cs.cmu.edu/~rgs/mmars-gloss.html
