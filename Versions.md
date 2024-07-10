@@ -1,14 +1,14 @@
 ### Codenames
 The codenames for this app are Martian names
 
-|Date   |Version | Codename  |
-|-------|--------|-----------|
-|Aug 2012   |3.0   |Lakor|
-|Jan 2013   |3.1   |Marvin|
-|May 2016   |3.2   |Marvin2|
-|Mar 2019   |4.0   |Notan|
-|TBD 2019   |5.0   |Orbitron|
-| TBD | TBD| Paladin|
+|Date       |Version | Codename  |
+|-----------|--------|-----------|
+|Aug 2012   |3.0     | Lakor|
+|Jan 2013   |3.1     | Marvin|
+|May 2016   |3.2     | Marvin2|
+|Mar 2019   |4.0     | Notan|
+|Aug 2023   |4.1     | Orbitron|
+|Jul 2024   |4.2     | Paladin|
 | TBD | TBD| Quantum|
 | TBD | TBD| Radiant|
 | TBD | TBD| Seraph|
